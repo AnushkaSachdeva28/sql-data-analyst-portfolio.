@@ -18,3 +18,13 @@ Analysis of the IBM HR Analytics Employee Attrition dataset in MySQL.
 CASE WHEN, GROUP BY, HAVING, aggregate functions, age bucketing
 ## How to run
 Run queries.sql in MySQL Workbench on the hr_attrition table.
+## Insights
+- About 1 in 6 employees (237 of 1,470) left the company.
+- Sales Representatives have the highest attrition (39.76%), more than double the overall rate.
+- Employees who work overtime leave about 3 times as often (30.53% vs 10.44%).
+- Employees who left earned about 30% less on average (4,787 vs 6,833 per month).
+- The youngest employees (under 25) have the highest attrition (39.18%).
+- Managers and Research Directors have the lowest attrition (below 6%).
+
+## Note
+These results show patterns, not causes. For example, overtime is linked to higher attrition, but this analysis cannot prove that overtime is the reason people leave.
