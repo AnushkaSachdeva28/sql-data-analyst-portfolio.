@@ -1,7 +1,9 @@
-# Hr Attrition Analysis using SQL
-Dataset used from kaggle 
-Q:1 - What is the total number of employees, how many left (Attrition = 'Yes'), and what is the attrition rate in %?
-total_employee = 1470	
-employee_left = 237	
-attrition_rate = 16.12
-Here, the total number of employees in the company are 1470 , employees who left the company are 237 and the attrition rate is 16.12%.
+# HR Attrition Analysis using SQL
+Analysis of the IBM HR Analytics Employee Attrition dataset in MySQL.
+## Business questions
+- What is the overall attrition rate?
+- Which departments and job roles lose the most employees?
+- Does overtime affect attrition?
+- Do people who left earn less?
+- How does attrition change with age?
+- Which JobRole and Department combinations have the highest attrition?
