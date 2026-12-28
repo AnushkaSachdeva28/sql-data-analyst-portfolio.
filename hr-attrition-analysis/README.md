@@ -1,4 +1,4 @@
-Hr-Attrition-Analysis
+# Hr Attrition Analysis using SQL
 Dataset used from kaggle 
 Q:1 - What is the total number of employees, how many left (Attrition = 'Yes'), and what is the attrition rate in %?
 total_employee = 1470	
