@@ -14,3 +14,7 @@ Analysis of the IBM HR Analytics Employee Attrition dataset in MySQL.
 - Overtime: 30.53% attrition with overtime vs 10.44% without
 - Average monthly income: 4787.09 (left) vs 6832.74 (stayed)
 - Highest-attrition age group: Under 25 (39.18%)
+## SQL skills used
+CASE WHEN, GROUP BY, HAVING, aggregate functions, age bucketing
+## How to run
+Run queries.sql in MySQL Workbench on the hr_attrition table.
