@@ -101,7 +101,15 @@
                                           Michigan	(76136.07400000002)
                                           Ohio	(75130.34999999993)
                                           Virginia	(70636.71999999999)
-                                          
+ ## SQL skills used
+CASE WHEN, GROUP BY, HAVING, aggregate functions, age bucketing
+
+## How to run
+Run queries.sql in MySQL Workbench on the hr_attrition table.
+
+## Note
+These results show patterns, not causes. For example, overtime is linked to higher attrition, but this analysis cannot prove that overtime is the reason people leave.
+                                         
                                           
                                           
                                           
